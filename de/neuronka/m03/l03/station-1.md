@@ -6,7 +6,7 @@
 # Block und Agent am Punkt
 
 ## Station 1 — Pflöcke
-1. Die Ecken des Grundstücks stehen auf den Schildern. Sag, wo die zwei Pflöcke aus dem Programm **pegs** landen, und starte **pegs** im Chat.
+1. Die Ecken des Grundstücks: **12, 3, 8**; **18, 3, 8**; **12, 3, 13** und **18, 3, 13**. Sag, wo die zwei Pflöcke aus dem Programm **pegs** landen, und starte **pegs** im Chat.
 2. Ein Pflock schwebt in der Luft. Vergleiche seine Zahlen mit der Ecke: X, Y, Z der Reihe nach. Tausche zwei Zahlen.
 3. Füge zwei ``||blocks:platziere||``-Befehle für die anderen zwei Ecken hinzu. Sag, wo jeder Pflock landet.
 4. Drücke den Steinknopf und starte **pegs** noch einmal.
