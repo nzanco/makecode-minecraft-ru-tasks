@@ -1,6 +1,6 @@
 {
     "name": "makecode-minecraft-ru-tasks",
-    "version": "0.16.0",
+    "version": "0.17.0",
     "description": "Russian and German Code Builder task files for Neuronka's Minecraft Education course.",
     "dependencies": {
         "core": "*",
@@ -116,7 +116,15 @@
         "neuronka/m03/l04/station-1.md",
         "neuronka/m03/l04/station-2.md",
         "neuronka/m03/l04/station-3.md",
-        "neuronka/m03/l04/teacher.md"
+        "neuronka/m03/l04/teacher.md",
+        "de/neuronka/m04/l01/station-1.md",
+        "de/neuronka/m04/l01/station-2.md",
+        "de/neuronka/m04/l01/station-3.md",
+        "de/neuronka/m04/l01/teacher.md",
+        "neuronka/m04/l01/station-1.md",
+        "neuronka/m04/l01/station-2.md",
+        "neuronka/m04/l01/station-3.md",
+        "neuronka/m04/l01/teacher.md"
     ],
     "supportedTargets": [
         "minecraft"
