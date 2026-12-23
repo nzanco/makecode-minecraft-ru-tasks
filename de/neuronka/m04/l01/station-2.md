@@ -6,9 +6,9 @@
 
 ## Ein Boden aus einer Schicht
 
-1. Auf dem Plan hat der Boden eine Schicht. Starte **floor** und vergleiche das Ergebnis mit dem Plan.
-2. Sage, was du siehst und welche Zahl die Höhe angibt.
-3. Drücke den Knopf zum Zurücksetzen, ändere eine Zahl und starte **floor** noch einmal.
+1. Auf dem Plan hat der Boden eine Schicht, beide Ecken liegen auf der Höhe Y = 4. Starte **floor** und zähle die Schichten.
+2. Sage, wie viele Schichten du siehst. Vergleiche die Höhe Y in den beiden Ecken.
+3. Drücke den Knopf zum Zurücksetzen. Ändere eine Zahl, damit der ganze Boden auf der Höhe 4 liegt. Starte **floor** noch einmal.
 
 #### ~ tutorialhint
 

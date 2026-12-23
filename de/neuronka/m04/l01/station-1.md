@@ -12,7 +12,7 @@
 
 #### ~ tutorialhint
 
-Verschiebe das rechte Ende um ein Feld nach links.
+Verschiebe die zweite Ecke um ein Feld näher an die erste.
 
 ```template
 player.onChat("row", function () {
